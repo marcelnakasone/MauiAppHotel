@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.Sobre"
+             Title="Sobre">
+	<VerticalStackLayout  
+            Padding="20"
+            VerticalOptions="Center">
+
+		<Label Text="Sobre"
+               FontFamily="Kalam"
+               FontSize="40"
+               HorizontalOptions="Center" 
+               TextColor="Yellow"/>
+
+    		<Border BackgroundColor="black"
+                Padding="15"
+                StrokeShape="RoundRectangle 10">
+			<VerticalStackLayout>
+
+				<Label Text="Desenvolvido por Marcel Nakasone" 
+                    FontSize="15"/>
+				<Label Text="Desenvolvido em 2025" />
+			</VerticalStackLayout>
+		</Border>
+
+		<Button Text="Voltar"
+        BackgroundColor="{StaticResource Gray100}"
+        TextColor="Purple"
+        Clicked="Hospedagem_Clicked"/>
+
+	</VerticalStackLayout>
+</ContentPage>
